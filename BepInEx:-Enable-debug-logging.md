@@ -1,4 +1,4 @@
-To enable debug logging in BepInEx, you have to edit a few lines in `Valheim\BepInEx\config\BepInEx.cfg`. Make a backup first so that you can revert these settings easily afterwards!
+To enable debug logging in BepInEx, you have to edit a few lines in `BepInEx\config\BepInEx.cfg`. Make a backup first so that you can revert these settings easily afterwards!
 
 First, in the section `[Harmony.Logger]` there is a setting titled `LogChannels`. Add `Debug` to it, so that it reads:
 
